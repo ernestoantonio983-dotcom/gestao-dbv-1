@@ -1,0 +1,10 @@
+{
+  "name": "GESTÃO DBV",
+  "short_name": "Gestão DBV",
+  "description": "Gestão de unidades, desbravadores e classes do Clube de Desbravadores.",
+  "lang": "pt",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#102b26"
+}
